@@ -8,7 +8,7 @@ import json
 import random
 from pathlib import Path
 from typing import Iterable
-
+from codefix_env.tasks.cpp.easy import CPP_EASY_TASKS
 from pydantic import ValidationError
 
 from codefix_env.models import Difficulty, Task, TaskSplit
