@@ -241,4 +241,33 @@ def is_adult(age):
             TestCase(name="test_old", code="assert is_adult(65) == True"),
         ],
     ),
+
+    # Task E9: Wrong multiplication operator
+    Task(
+        id="easy-009-wrong-multiplication",
+        title="Wrong Multiplication Operator",
+        description="The function should multiply two numbers but incorrectly adds them.",
+        difficulty=Difficulty.EASY,
+        bug_category=BugCategory.WRONG_OPERATOR,
+        tags=["operators", "arithmetic"],
+        max_steps=10,
+        buggy_code="""\
+def multiply(a, b):
+    return a + b
+""",
+        solution_code="""\
+def multiply(a, b):
+    return a * b
+""",
+        hints=[
+            "Check which arithmetic operation the function performs.",
+            "The multiplication operator in Python is *.",
+        ],
+        test_cases=[
+            TestCase(name="test_positive", code="assert multiply(3, 4) == 12"),
+            TestCase(name="test_zero", code="assert multiply(5, 0) == 0"),
+            TestCase(name="test_negative", code="assert multiply(-2, 3) == -6"),
+            TestCase(name="test_float", code="assert multiply(1.5, 2) == 3.0"),
+        ],
+    ),
 ]
